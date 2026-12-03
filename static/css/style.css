@@ -697,3 +697,62 @@ input:focus, select:focus, textarea:focus {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* WebGPU Shader Canvas inside Vice Card */
+.vice-card {
+    padding: 20px;
+}
+
+.vice-shader-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 0;
+}
+
+.vice-shader-toolbar {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    background: rgba(9, 6, 18, 0.58);
+    backdrop-filter: blur(8px);
+    padding: 8px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.shader-status {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--cyan);
+}
+
+.shader-modes {
+    display: flex;
+    gap: 6px;
+}
+
+.shader-mode-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #f8f7fc;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.shader-mode-btn.active,
+.shader-mode-btn:hover {
+    background: var(--pink);
+    border-color: var(--pink);
+}

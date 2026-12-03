@@ -34,7 +34,7 @@
         <section id="hero" class="hero">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <div class="eyebrow">ROCKSTAR GAMES • STATE OF LEONIDA</div>
+                    <div class="eyebrow">ROCKSTAR GAMES • STATE OF LEONIDA • WEBGPU SHADER</div>
                     <h1 class="hero-title">
                         ДОБРО ПОЖАЛОВАТЬ В <span class="gradient-text">ВАЙС-СИТИ</span>
                     </h1>
@@ -63,13 +63,20 @@
 
                 <div class="hero-visual">
                     <div class="vice-card">
-                        <div class="vice-sun"></div>
+                        <canvas id="vice-shader-canvas" class="vice-shader-canvas"></canvas>
+                        <div class="vice-shader-toolbar">
+                            <span class="shader-status" id="shader-status">WebGPU: инициализация...</span>
+                            <div class="shader-modes" id="shader-modes">
+                                <button type="button" class="shader-mode-btn active" data-mode="0">Закат</button>
+                                <button type="button" class="shader-mode-btn" data-mode="1">Неон</button>
+                                <button type="button" class="shader-mode-btn" data-mode="2">Волна</button>
+                            </div>
+                        </div>
                         <div class="vice-palms">
                             <div class="vice-badge">LEONIDA • USA</div>
                             <h2>VICE CITY</h2>
                             <p>ЛЮСИЯ КАМИНОС &amp; ДЖЕЙСОН ДЮВАЛЬ</p>
                         </div>
-                        <div class="vice-grid-floor"></div>
                     </div>
                 </div>
             </div>
@@ -82,9 +89,7 @@
                     <span class="section-tag">ОСОБЕННОСТИ ИГРЫ</span>
                     <h2>Новый уровень открытого мира</h2>
                 </div>
-                <div class="highlights-grid" id="highlights-container">
-                    <!-- Заполняется через JS из /api/game-info -->
-                </div>
+                <div class="highlights-grid" id="highlights-container"></div>
             </div>
         </section>
 
@@ -102,9 +107,7 @@
                         <button class="filter-btn" data-filter="other">Криминальный мир</button>
                     </div>
                 </div>
-                <div class="cards-grid" id="characters-container">
-                    <!-- Заполняется через JS из /api/characters -->
-                </div>
+                <div class="cards-grid" id="characters-container"></div>
             </div>
         </section>
 
@@ -118,9 +121,7 @@
                         От неоновых бульваров Вайс-Сити до диких болот и северных горных парков.
                     </p>
                 </div>
-                <div class="regions-grid" id="regions-container">
-                    <!-- Заполняется через JS из /api/regions -->
-                </div>
+                <div class="regions-grid" id="regions-container"></div>
             </div>
         </section>
 
@@ -152,9 +153,7 @@
 
                 <div class="community-feed">
                     <h3>Последние записи игроков</h3>
-                    <div id="notes-container" class="notes-list">
-                        <!-- Заполняется через JS из /api/notes -->
-                    </div>
+                    <div id="notes-container" class="notes-list"></div>
                 </div>
             </div>
         </section>
@@ -163,7 +162,7 @@
     <footer class="footer">
         <div class="container footer-inner">
             <div>
-                <strong>GTA VI Fan Portal</strong> — учебный full-stack проект на Python (Flask) + JavaScript.
+                <strong>GTA VI Fan Portal</strong> — учебный full-stack проект на Python (Flask) + JS + WebGPU.
             </div>
             <div class="footer-note">
                 Grand Theft Auto VI является торговой маркой Rockstar Games / Take-Two Interactive.
